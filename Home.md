@@ -4,7 +4,7 @@ Fractal on Sissejuhatus erialasse aine ülesanne: veebileheprojekt.
 See veebileht tutvustab lugejatele lühidalt ja põnevalt fractalli kontsepti.
 
 Tiimiliged:
-* Aleksander Daniel Veske - Teised lehed, wiki, desainiidee.
+* Aleksander Daniel Veske - Teised lehed, wiki, desainiideed, disain.
 * Maxim Makarskiy - Fraktallite demosid, GitHubi juhtimine (management).
 * Gordei Pribõtkin - Tiitelleht, disain.
 
