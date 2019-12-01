@@ -1,5 +1,9 @@
 # Welcome to Fractals wiki!
 
+[Home](https://github.com/morger007/Fractals/wiki/Home)
+
+[Eesti Wiki](https://github.com/morger007/Fractals/wiki/Eesti-Wiki)
+
 Fractals are webpage project for Introduction into Speciality subject.
 This is webpage which provides brief information and concept about fractals.
 
