@@ -3,6 +3,7 @@
 [Home](https://github.com/morger007/Fractals/wiki/Home)
 
 [Eesti Wiki](https://github.com/morger007/Fractals/wiki/Eesti-Wiki)
+
 This project is a part of an introduction into speciality course at Tartu University faculty of Computer Science.
 This webpage provides a brief introduction into the concept of fractals.
 
