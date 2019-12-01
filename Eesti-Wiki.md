@@ -4,9 +4,9 @@ Fractals on Sissejuhatus erialasse aine ülesanne: veebileheprojekt.
 See veebileht tutvustab lugejatele lühidalt ja põnevalt fractalli kontsepti.
 
 Tiimiliged:
-* Aleksander Daniel Veske - teised lehed, wiki, disainiideed, disain.
-* Maxim Makarskiy - fraktallite demosid, GitHubi juhtimine.
-* Gordei Pribõtkin - tiitelleht, disain.
+* Aleksander Daniel Veske - about leht, sources leht, boonus sisu, wiki, disainiideed, disain.
+* Maxim Makarskiy - ruudu ja kolmnurk lehed (fractali demosid js'iga), GitHub'i juhtimine.
+* Gordei Pribõtkin - tiitelleht (js, gifs, transition), disain.
 
 Kõige raskem oli töö CSSiga, oli raske saavutada korraliku lehe elementide paigutust. Õppisime
 muidugi väga palju CSS'ist, HTML'ist ja JavaScript'ist, ning kuidas need kokku lähevad ühtlase
