@@ -1,5 +1,4 @@
 # Welcome to Fractals wiki!
-Here you can choose language you want to read wiki with.
 
 [Eesti Wiki](https://github.com/morger007/Fractals/wiki/Eesti-Wiki)
 
