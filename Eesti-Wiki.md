@@ -2,7 +2,7 @@
 
 [Home](https://github.com/morger007/Fractals/wiki/home)
 
-[English Wiki](https://github.com/morger007/Fractals/wiki/English-Wiki)
+[Eesti Wiki](https://github.com/morger007/Fractals/wiki/Eesti-Wiki)
 
 Fractals on Sissejuhatus erialasse aine ülesanne: veebileheprojekt.
 See veebileht tutvustab lugejatele lühidalt ja põnevalt fractalli kontsepti.
